@@ -1,4 +1,4 @@
-** Link-book**
+## **Link-book**
 
 Team Members: Philip Gilbreth, Bryan Biswell, Evan Datz, David Schneider, Kenrick Niedbalski, James Barksdale
 
