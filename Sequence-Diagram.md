@@ -1,0 +1,1 @@
+![Sequence Diagram](http://imgur.com/58f0qt8.png)
